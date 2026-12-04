@@ -6,7 +6,8 @@
 
 | Работа | Тема |
 |---|---|
-| [ ](/README.md) | |
-| [ ](/README.md) | |
+| [Лабораторная работа "Графы: представление в памяти, алгоритмы прохождения и
+кратчайшие пути" ](laboratory_assignment_graphsRepresentationInMemoryTraversalAlgorithmsAndShortestPaths/README.md) | |
+<!--| [ ](/README.md) | |-->
 
 Стартовые примеры и объяснения приёмов находятся в [материалах](../materials/README.md).
