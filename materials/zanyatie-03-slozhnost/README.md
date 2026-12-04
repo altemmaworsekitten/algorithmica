@@ -2,8 +2,6 @@
 
 **Презентация:** https://algorthimization-course-vvodnoe.vercel.app/op04-algoritmizaciya/lessons/03-slozhnost-i-o-notaciya/index.html
 
-**Конспект:** [lectures/zanyatie-03-slozhnost.md](../../lectures/zanyatie-03-slozhnost.md)
-
 Фрагменты для разметки, бланк ответов и автопроверка лежат в задании [`lesson_02`](../../homework/02-complexity/README.md).
 
 | Файл | Что это |

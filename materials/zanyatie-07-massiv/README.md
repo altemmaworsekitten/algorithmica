@@ -2,8 +2,6 @@
 
 **Презентация:** https://algorthimization-course-vvodnoe.vercel.app/op04-algoritmizaciya/lessons/07-massiv-indeksy-granicy/index.html
 
-**Конспект:** [lectures/zanyatie-07-massiv.md](../../lectures/zanyatie-07-massiv.md)
-
 | Файл | Что это |
 |---|---|
 | [`lesson_07/`](lesson_07/) | стартовый набор на Python: условие `task.md`, заготовки `solution.py`, 27 тестов, карточка изменения, заметка о сложности, домашнее задание |
