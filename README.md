@@ -14,7 +14,11 @@
 
 | Работа | Статус |
 |---|---|
-| [Графы: представление в памяти, алгоритмы прохождения и кратчайшие пути](practice/lab-graphs/README.md) | Готово к проверке |
+| [Графы: представление в памяти, алгоритмы прохождения и кратчайшие пути](practice/lab-graphs/README.md) | ★★★★★ |
+| [Графы и отношения](practice/graph-exercises/7-1/report.md) | Сдано |
+| [Представление графов в памяти](practice/graph-exercises/7-2/report.md) | Сдано |
+| [Алгоритмы работы с графами](practice/graph-exercises/7-3/report.md) | Сдано |
+| [Практическое применение графов](practice/graph-exercises/7-4/report.md) | Сдано |
 
 [Домашние задания](homework/README.md) · [Практические и лабораторные работы](practice/README.md) · [Порядок сдачи](docs/SUBMIT.md)
 
